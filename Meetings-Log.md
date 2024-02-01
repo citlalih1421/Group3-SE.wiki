@@ -1,0 +1,1 @@
+This is a log for the meetings that our group has organized. 
