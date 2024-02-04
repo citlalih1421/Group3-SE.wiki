@@ -20,7 +20,10 @@ During this meeting we were introduced to issues on git-hub by our lab instructo
    
 During the collaborative session, Gage Fulwood and John Mark Taylor worked together to address various issues. Gage closed an issue related to Section 1.2 Document Conventions, with assistance from John Mark Taylor. Gage also focused on Section 2.3, concerning user classes and characteristics. Additionally, Gage completed Section 1.5. Later in the day, Yusuf arrived. On the same day, John Mark Taylor established the team meeting log
 ****************************************************************************************************************************************************
+02/03/2024
+7:00pm-11:59pm
 
-
+In this meeting, Gage Fulwood and Yusuf Sarigul successfully concluded the finalization of previous sections and initiated the outlining of System Features in Section 3. Gage completed the system features subsections for User Registration & Authentication and Customer Support, while Yusuf addressed Search & Navigation, Product Reviews, and Profile Management. Additionally, the two collaboratively identified three more system features – Product & Catalog Listings, Shopping Cart, and Checkout & Order Processing – for the team to focus on. Task responsibilities were clearly distributed, establishing a roadmap for efficient teamwork. Gage Fulwood took the initiative to document the meeting log the next day, ensuring a comprehensive record of discussions and decisions, marking a pivotal point in progressing towards the completion of Section 3.
+****************************************************************************************************************************************************
 
  
