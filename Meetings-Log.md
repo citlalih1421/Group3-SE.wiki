@@ -25,5 +25,9 @@ During the collaborative session, Gage Fulwood and John Mark Taylor worked toget
 
 In this meeting, Gage Fulwood and Yusuf Sarigul successfully concluded the finalization of previous sections and initiated the outlining of System Features in Section 3. Gage completed the system features subsections for User Registration & Authentication and Customer Support, while Yusuf addressed Search & Navigation, Product Reviews, and Profile Management. Additionally, the two collaboratively identified three more system features – Product & Catalog Listings, Shopping Cart, and Checkout & Order Processing – for the team to focus on. Task responsibilities were clearly distributed, establishing a roadmap for efficient teamwork. Gage Fulwood took the initiative to document the meeting log the next day, ensuring a comprehensive record of discussions and decisions, marking a pivotal point in progressing towards the completion of Section 3.
 ****************************************************************************************************************************************************
+02/02/24
+5:00pm-9:30pm 
 
+During this meeting team members Gage Fulwood, John Taylor, and Citlali Hernandez-Lopez met. Team leader Gage Fulwood had assigned issues the previous night and that was what we worked on for the majority of time. Gage Fulwood completed revising 3.8, writing 4.2, and overall revision of the document. John Mark Taylor completed sections 3.3 and 3.4. Citlali Hernandez completed section 2.1, a diagram, and revision of the document. 
+****************************************************************************************************************************************************
  
