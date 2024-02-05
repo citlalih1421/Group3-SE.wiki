@@ -1,1 +1,0 @@
-Finishing section 1 of SRS. Brainstormed about the functional and nonfunctional requirements. Finished the readme.md on github. Assigned issues to the group for the SRS. 
