@@ -30,4 +30,7 @@ In this meeting, Gage Fulwood and Yusuf Sarigul successfully concluded the final
 
 During this meeting team members Gage Fulwood, John Taylor, and Citlali Hernandez-Lopez met. Team leader Gage Fulwood had assigned issues the previous night and that was what we worked on for the majority of time. Gage Fulwood completed revising 3.8, writing 4.2, and overall revision of the document. John Mark Taylor completed sections 3.3 and 3.4. Citlali Hernandez completed section 2.1, a diagram, and revision of the document. 
 ****************************************************************************************************************************************************
- 
+ 02/14/2024
+3:30pm-5:30pm 
+During this meeting team members Gage Fulwood, John Taylor, Citlali Hernandez, and Yusuf Sarigul met. The meeting was primarily focused on the completion of tasks that were already working Citlali was working on the use case diagrams, Gage was working on the class diagrams, John was working on the functional UML sequence diagrams, and Yusuf was working on the admin use case diagrams. This meeting was also used to hold team discussion regarding the assignments that we tackled as an individual.  
+******************************************************************************************************************************************************
