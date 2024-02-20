@@ -34,3 +34,9 @@ During this meeting team members Gage Fulwood, John Taylor, and Citlali Hernande
 3:30pm-5:30pm 
 During this meeting team members Gage Fulwood, John Taylor, Citlali Hernandez, and Yusuf Sarigul met. The meeting was primarily focused on the completion of tasks that were already working Citlali was working on the use case diagrams, Gage was working on the class diagrams, John was working on the functional UML sequence diagrams, and Yusuf was working on the admin use case diagrams. This meeting was also used to hold team discussion regarding the assignments that we tackled as an individual.  
 ******************************************************************************************************************************************************
+02/19/2024
+3:30pm-5:00pm
+During this meeting all team members were present. Gage Fulwood continued to work on the class diagrams and setup the Trello account. John Taylor completed the sequence diagrams and added them as a commit in git hub, while also adding them to the wiki. John Taylor continued his work to make sure that each issue had a branch in github, and updated the meetings log. Citlali Hernandez continued her work on use case diagrams while also aiding in the process of setting up the team Trello page. Yusuf Sarigul was a great aid to the team as he completed the admin use case diagrams, and began working on the behavioral diagrams. Easton Greenwood took on his first issue for sprint 2 of architectural design. 
+******************************************************************************************************************************************************
+02/20/2024
+During this team meeting team members Yusuf Sarigul, Citlali Hernandez, and John Taylor met. Citlali was wrapping up her work on the use case diagrams as well as completing assignments of tasks in Trello. Yusuf continued his work on the behavioral diagrams. John Taylor updated the meeting logs in github. 
