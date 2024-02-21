@@ -1,1 +1,1 @@
-![](https://github.com/citlalih1421/Group3-SE/blob/24a8994d5b368992f695ee1e96c17d0b3797f019/UML%20ShoeBae.pdf)
+![UML](https://github.com/citlalih1421/Group3-SE/blob/24a8994d5b368992f695ee1e96c17d0b3797f019/UML%20ShoeBae.pdf)
