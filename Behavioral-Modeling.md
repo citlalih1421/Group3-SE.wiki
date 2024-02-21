@@ -9,3 +9,5 @@
 
 ### **(-----Administration Stories-----)**
 
+![Activity diagram](https://github.com/citlalih1421/Group3-SE/assets/130023668/4f9bb57c-3343-41e7-b650-64cc9fd52e49)
+![Activity diagram (1)](https://github.com/citlalih1421/Group3-SE/assets/130023668/c63654fb-c64b-4332-a8cd-9c1032a607b3)
