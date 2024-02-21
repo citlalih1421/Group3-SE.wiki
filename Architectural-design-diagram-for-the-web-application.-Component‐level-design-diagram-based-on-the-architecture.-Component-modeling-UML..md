@@ -1,1 +1,1 @@
-Upload PDF here
+[ArchitecturalDiagram](https://github.com/citlalih1421/Group3-SE/blob/main/ArchitectureDiagram.pdf)
