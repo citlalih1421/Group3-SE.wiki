@@ -39,4 +39,9 @@ During this meeting team members Gage Fulwood, John Taylor, Citlali Hernandez, a
 During this meeting all team members were present. Gage Fulwood continued to work on the class diagrams and setup the Trello account. John Taylor completed the sequence diagrams and added them as a commit in git hub, while also adding them to the wiki. John Taylor continued his work to make sure that each issue had a branch in github, and updated the meetings log. Citlali Hernandez continued her work on use case diagrams while also aiding in the process of setting up the team Trello page. Yusuf Sarigul was a great aid to the team as he completed the admin use case diagrams, and began working on the behavioral diagrams. Easton Greenwood took on his first issue for sprint 2 of architectural design. 
 ******************************************************************************************************************************************************
 02/20/2024
-During this team meeting team members Yusuf Sarigul, Citlali Hernandez, and John Taylor met. Citlali was wrapping up her work on the use case diagrams as well as completing assignments of tasks in Trello. Yusuf continued his work on the behavioral diagrams. John Taylor updated the meeting logs in github. 
+12:30pm-1:45pm
+During this team meeting team members Yusuf Sarigul, Citlali Hernandez, and John Taylor met. Citlali was wrapping up her work on the use case diagrams as well as completing assignments of tasks in Trello. Yusuf continued his work on the behavioral diagrams. John Taylor updated the meeting logs in github.
+******************************************************************************************************************************************************
+02/21/2024
+2:00pm-4:00pm
+During this team meeting, Citlali Hernandez and Gage Fulwood met to finalize the architectural diagrams, component-level design diagrams, and the UML Component modeling. Gage revised and uploaded the architectural diagram provided by Easton Greenwood, while Citlali completed the component-level design diagram and the UML component modeling. Gage Fulwood updated the meeting log in GitHub.
