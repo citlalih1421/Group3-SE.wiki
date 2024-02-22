@@ -1,1 +1,1 @@
-[Architectural Diagram]([ArchitecturalDiagram](https://github.com/citlalih1421/Group3-SE/blob/main/ArchitectureDiagram-1.pdf))
+[Architectural Diagram](https://github.com/citlalih1421/Group3-SE/blob/main/ArchitectureDiagram-1.pdf)
