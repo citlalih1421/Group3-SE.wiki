@@ -45,3 +45,7 @@ During this team meeting team members Yusuf Sarigul, Citlali Hernandez, and John
 02/21/2024
 2:00pm-4:00pm
 During this team meeting, Citlali Hernandez and Gage Fulwood met to finalize the architectural diagrams, component-level design diagrams, and the UML Component modeling. Gage revised and uploaded the architectural diagram provided by Easton Greenwood, while Citlali completed the component-level design diagram and the UML component modeling. Gage Fulwood updated the meeting log in GitHub.
+******************************************************************************************************************************************************
+02/27/2024
+3:30pm-5:30pm
+The team began working on Sprint 3, with Citlali Hernandez working on frontend development for the webpage, while Gage Fulwood and John Taylor worked to revise the UML diagrams and overall program design before implementing the backend. Yusuf Sarigul and Easton Greenwood worked on writing the Test Plan document for some of our system features. Gage Fulwood logged this meeting.
