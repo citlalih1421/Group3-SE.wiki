@@ -15,4 +15,12 @@
 **Locally Running Django Webserver**
 * python manage.py runserver
 
+**WIP: Creating DB in PGAdmin4** _THIS ONLY NEEDS TO BE DONE ONCE ON YOUR PC_
+1. Open PGAdmin4
+2. Select 'Servers'
+3. Right-click 'Databases'
+4. Select 'Create'
+5. Enter name as 'shoebae_db'
+6. That's all there, but this is where tables will be stored for the website, but since we are not deployed, you have to just locally make the db.
+
 **WIP: URLs, Views, Models, Static, Apps, Using PGAdmin4**
