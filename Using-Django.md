@@ -15,6 +15,9 @@
 **Locally Running Django Webserver**
 * python manage.py runserver
 
+**Creating a New Django App**
+* python manage.py startapp app_name
+
 **WIP: Creating DB in PGAdmin4** _THIS ONLY NEEDS TO BE DONE ONCE ON YOUR PC_
 1. Open PGAdmin4
 2. Select 'Servers'
