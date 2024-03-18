@@ -6,7 +6,9 @@
 3. pip install django _(Allows us to use django)_
 4. pip install pillow _(Allows us to use images)_
 5. pip install psycopg2 _(Allows us to use postgresql)_
-4. deactivate _(Deactivates your virtual environment when you no longer need it)_
+6. pip install django-mptt
+7. pip install django-mptt-admin
+8. deactivate _(Deactivates your virtual environment when you no longer need it)_
 
 **Installing PostgreSQL & PGAdmin4**
 * (PostgreSQL) https://www.enterprisedb.com/downloads/postgres-postgresql-downloads _(uncheck stackbuilder when installing)_
