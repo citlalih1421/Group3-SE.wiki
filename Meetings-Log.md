@@ -49,3 +49,12 @@ During this team meeting, Citlali Hernandez and Gage Fulwood met to finalize the
 02/27/2024
 3:30pm-5:30pm
 The team began working on Sprint 3, with Citlali Hernandez working on frontend development for the webpage, while Gage Fulwood and John Taylor worked to revise the UML diagrams and overall program design before implementing the backend. Yusuf Sarigul and Easton Greenwood worked on writing the Test Plan document for some of our system features. Gage Fulwood logged this meeting.
+******************************************************************************************************************************************************
+03/18/2024
+3:30pm-5:30pm
+On this day in the lab our team discussed what each member needed to be doing the members present in lab that day were Gage Fulwood, Yusuf Sarigul, John Taylor, and Easton Greenwood. Gage Fulwood assisted other members of the team with getting their server connected and running, he answered questions about a wide range of things. John Taylor began working on the permissions and got pretty close to finishing those in the end Gage Fulwood's assistance was needed. 
+******************************************************************************************************************************************************
+03/19/2024
+3:00pm-7:30pm
+On this day the team met on their own time the team members present were Gage Fulwood, Citlali Hernandez, Yusuf Sarigul, and John Mark Taylor. 
+During this meeting team leader Gage Fulwood assisted with getting Citlali Hernandez's Django server up and running afterwards she went on to work on the front end development of the project. Gage Fulwood then continued his work on the backend development of the project while assisting other team members with any questions that they had as well. John Mark Taylor was working on the backend development of the project mainly with little work done on the front end which was later revised by Citlali. Yusuf Sarigul worked on implementing actual testing through the files. 
